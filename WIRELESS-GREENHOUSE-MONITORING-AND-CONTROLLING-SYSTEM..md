@@ -1,0 +1,3 @@
+Recentlythere has been a significant increase in the useof greenhouses and as a result, there is complexity involved in monitoring climatic parameters which directly or indirectly govern the plant growth. Usually Some problemscan occur like frost, condensation andoverheating due lack of skilled technical labor to monitor and control the conditionswhich lead to the plants becoming damaged.
+Because of less availability of pesticides, high costs of pesticides,inadequatelabour, there is a need of amonitoring and controlling system for a greenhouse which will help farmers to monitor and control their crops remotely.
+
